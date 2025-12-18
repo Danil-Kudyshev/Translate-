@@ -1,0 +1,110 @@
+*{
+    font-family: "Roboto", sans-serif;
+}
+.footer_up p{
+    font-weight: 600;
+}
+.footer__container{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+.footer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer_div{
+    display: grid;
+    grid-template-columns: 250px 250px;
+    gap: 50px;
+    align-items: center;
+}
+.footer_div form {
+    display: grid;
+    grid-template-columns: 220px 50px;
+    gap: 20px;
+}
+p, button, input{
+    font-size: 25px;
+}
+button{
+    background-color: rgb(167, 120, 255);
+    border-radius: 10px ;
+    padding: 10px;
+    color: rgb(255, 255, 255);
+}
+button:hover{
+    background-color: rgb(146, 87, 255);
+}
+input{
+    border-bottom: 1px solid rebeccapurple;
+    padding: 5px 0px;
+}
+.cover {
+    margin: 20px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(255, 255, 255);
+}
+.popup{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.cover_hidden {
+    display: none;
+}
+.container_word{
+    display: flex;
+    gap: 20px;
+
+}
+.popup_word, .popup_wordTranslate{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.word_text p, .wordTranslate_text p {
+    padding: 5px 0px;
+    border-bottom: 1px solid rgb(7, 0, 0);
+}
+form {
+    display: grid;
+    grid-template-columns: 220px 50px;
+    gap: 20px;
+}
+.word_text, .wordTranslate_text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.word_text div, .wordTranslate_text div {
+    display: grid;
+    grid-template-columns: auto 45px;
+    gap: 22px;
+    align-items: center;
+}
+.delete_word {
+    padding: 7px;
+    background-color: rgb(255, 111, 111);
+    width: 50px;
+}
+.delete_word:hover {
+    background-color: rgb(255, 62, 62);
+}
+
+.red{
+    background-color: rgb(235, 20, 20);
+}
+.grin {
+    background-color: rgb(0, 204, 27);
+}
+.add_words, .add_wordsTranslate{
+    margin-left: 5px;
+}
